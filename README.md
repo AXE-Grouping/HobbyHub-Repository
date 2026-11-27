@@ -98,25 +98,18 @@ Los módulos que consideramos necesarios para el desarrollo de este proyecto son
 - <strong>Progreso:</strong> Analizar la infraestructura de red y definir su estructura.
 - <strong>Descripción del avance:</strong> La sección está aún por completar. Pero a partir de el 10-11-2026 ya hemos comenzado haciendo progreso
 
-    <details>
+   <details>
     <summary><strong>a) Diagrama de la red</strong></summary>
 
-    Se representará la estructura de la red, incluyendo los dispositivos conectados, las conexiones entre ellos y la distribución de servicios.
-
+  Se representará la estructura de la red, incluyendo los dispositivos conectados, las conexiones entre ellos y la distribución de servicios.
     </details>
-
     <details>
     <summary><strong>b) Mapa físico</strong></summary>
-
     Se describirá la disposición física de los equipos y dispositivos que forman la infraestructura del proyecto.
-
     </details>
-
     <details>
     <summary><strong>c) Mapa lógico</strong></summary>
-
     Se explicará la organización lógica de la red, incluyendo la relación entre servicios, equipos y protocolos utilizados.
-
     </details>
 
 </details>
