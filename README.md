@@ -89,6 +89,7 @@ Los módulos que consideramos necesarios para el desarrollo de este proyecto son
 
 - <strong>Progreso:</strong> Identificar herramientas, lenguajes y soluciones técnicas adecuadas para el proyecto.
 - <strong>Descripción del avance:</strong> Se ha empezado a valorar qué tecnologías serán necesarias para su desarrollo.
+[Read the Documentation](./backend.pdf)
 
 </details>
 
