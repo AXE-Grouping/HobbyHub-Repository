@@ -1,5 +1,7 @@
 # HobbyHub
 
+## IDEA
+ 
 ## JUSTIFICACIÓN DE LA IDEA
 
 La justificación de esta aplicación web surge a partir de la necesidad de facilitar la comunicación y la creación de lazos de amistad entre personas que compartan intereses similares. En la sociedad actual, muchas personas presentan dificultades para relacionarse y encontrar espacios adecuados para conocer a otras personas con afinidades comunes.
