@@ -1,45 +1,48 @@
 # HobbyHub
 
 ## IDEA
- 
+
+La idea original era poder crear un espacio en línea donde personas diferentes, de distintos orígenes y contextos, pudieran conectar a través de aficiones e intereses compartidos, formar grupos y comunidades y, con el tiempo, entablar amistades cercanas.
+
 ## JUSTIFICACIÓN DE LA IDEA
 
-La justificación de esta aplicación web surge a partir de la necesidad de facilitar la comunicación y la creación de lazos de amistad entre personas que compartan intereses similares. En la sociedad actual, muchas personas presentan dificultades para relacionarse y encontrar espacios adecuados para conocer a otras personas con afinidades comunes.
+La razón que nos llevó a todos a un acuerdo unánime fue poder crear una vía sencilla para que las personas a las que les cuesta abrirse o conocer gente nueva puedan conectar con quienes ya tienen cosas en común, ya que la incomodidad de no compartir intereses supone un gran obstáculo. Esta forma de conocer gente permitiría un comienzo casi sin fricciones y entrar directamente en un tema que ambas partes dominan, lo cual resulta mucho más cómodo para ambos.
 
 ### ¿Cómo?
 
-Nuestra propuesta consiste en una plataforma en la que cada usuario tendrá un perfil con una foto y una breve descripción personal. Para evitar que los resultados sean demasiado amplios o poco relevantes, se realizará un pequeño cuestionario inicial con preguntas sobre gustos e intereses. De esta forma, la aplicación mostrará perfiles con mayor afinidad, favoreciendo la conexión entre personas con características y preferencias similares.
+Para poder llevar a cabo algo así desde cero, lo cual es una tarea considerable, hemos diseñado un mapa de las diferentes máquinas virtuales (VMs) que tendríamos que ejecutar en nuestro ordenador para poder alojarlo. Utilizando sistemas operativos tanto Windows como Linux, podremos ejecutar una base de datos (BBDD) y también un servidor web activo (IIS).
 
 ### Objetivos
 
-El objetivo principal es facilitar el encuentro entre personas con intereses comunes, promoviendo la socialización y la creación de relaciones personales basadas en gustos compartidos. Así, los usuarios podrán conocer a otras personas, compartir actividades y pasar tiempo con personas con las que tengan mayor afinidad.
+El objetivo principal es facilitar el encuentro entre personas con intereses mutuos, promoviendo la socialización y amistades duraderas forjadas por la afinidad y la pasión compartida por las aficiones. De esta manera, los usuarios pueden conocer a otras personas con mentalidad similar y ambos pueden beneficiarse socialmente de ello.
 
 ## Público objetivo
 
-Este proyecto está dirigido principalmente a los jóvenes, ya que son un colectivo especialmente activo en la búsqueda de nuevas formas de socialización y relación con otras personas. La aplicación resulta especialmente útil para aquellos que desean ampliar su círculo social y conocer a personas con intereses similares en un entorno digital.
+Este proyecto está dirigido a los jóvenes y adultos jóvenes, ya que es un público colectivo que participa activamente en nuevas formas de socialización y vinculación con otras personas, por lo que nuestra idea encaja perfectamente con ellos. El sitio web resultará muy útil para quienes buscan ampliar su círculo social o completar un grupo de amigos encontrando personas con gustos y aficiones similares en un entorno digital.
 
 ## Módulos
 
-Los módulos que consideramos necesarios para el desarrollo de este proyecto son los siguientes:
+Los módulos que consideramos necesarios para el desarrollo del proyecto son los siguientes:
 
-- Seguridad: para proteger la información personal de los usuarios y garantizar la privacidad de los datos.
+- **Seguridad:** Para poder garantizar la privacidad y seguridad de la información de los usuarios, y poder proteger la privacidad y el anonimato en línea.
 
-- Desarrollo web: para estudiar y aplicar los conocimientos necesarios en la creación de una aplicación web funcional.
+- **Aplicaciones Web:** Para aplicar los principios aprendidos a lo largo del curso y desarrollar mejor nuestra idea hasta convertirla en un sitio web completo y funcional.
 
-- Servicios de red: para establecer la conexión necesaria entre los distintos servicios del sistema.
+- **Servicios de Red:** Utilizaríamos este módulo para aprender los protocolos de red adecuados que permitan interconectar nuestras máquinas virtuales para el funcionamiento de nuestra idea.
 
-- Sistemas operativos: para configurar el servidor y el equipo de prueba necesario para el correcto funcionamiento de la aplicación.
+- **Sistemas Operativos:** Este módulo se utilizaría para configurar los servidores y las medidas de seguridad junto con las copias de seguridad y el enrutamiento, con el fin de obtener un servicio que funcione correctamente y que podamos probar y mostrar en la presentación de fin de curso.
 
 ## Materiales
 
-- Físicos
+- **Físicos:** Necesitamos un ordenador de sobremesa capaz de ejecutar todas nuestras máquinas virtuales con cierto margen de rendimiento; esto es para asegurar que el servicio se mantenga fluido y estable incluso bajo una carga más pesada.
 
-- Lógicos
+- **Lógicos:** Necesitaremos poder documentar esto en nuestra página de GitHub, para poder demostrarlo con un progreso y un diseño bien redactados.
 
 ## Recursos
 
--   (PENDIENTE POR RELLENAR)
-
+- Utilizamos **miro.com** para hacer nuestro *mockup* y *wireframe* para el diseño final.
+- Luego pasamos a **meta.ai** para obtener ayuda a la hora de plasmar nuestras ideas en imágenes para el logotipo.
+- También utilizamos **MySQL** en varias clases para aprender los conceptos básicos de SQL y gestión de bases de datos.
 
 ---
 
@@ -48,190 +51,112 @@ Los módulos que consideramos necesarios para el desarrollo de este proyecto son
   <h2>📘 Índice del proyecto</h2>
 </div>
 
-> Proyecto académico desarrollado por el grupo de SMX 2.
-
 ## 👥 Equipo
 
-- Asier
-- Eric
 - Xavi
+- Eric
+- Asier
 
 ### Clase
 
-- SMX 2
+- SMX2
 
 ---
 
 <details open>
-<summary><strong>1. Introducción - ¿qué estamos haciendo?</strong></summary>
+<summary><strong>1. Introducción</strong></summary>
 
-- <strong>Progreso:</strong> Definir la idea principal del proyecto, su objetivo y la finalidad del sistema.
-- <strong>Descripción del avance:</strong> Se está planteando la propuesta general de HobbyHub y el contexto de uso dentro del entorno académico.
-- <strong> Planteamiento del proyecto </strong> Durante los primeros días, hemos estado formandonos, creando este GitHub y tambien nuestro Trello.
+Para introducir este proyecto, hemos contemplado hasta dónde hemos llegado en su planteamiento, hasta dónde planeamos llevarlo y el contexto de cómo podemos presentarlo como un proyecto académico.
+
 </details>
 
 <details>
 <summary><strong>2. Briefing de ideas</strong></summary>
 
-- <strong>Progreso:</strong> Recoger ideas relevantes y seleccionar la propuesta más viable.
-- <strong>Descripción del avance:</strong> Se está trabajando en la línea principal del proyecto y en la concreción de la idea base.
+Durante la lluvia de ideas sobre los posibles proyectos candidatos, las opciones fueron: una sonda biomonitora para agricultura que sube datos a una aplicación con IA con una interfaz que, una vez que proporcionas el nombre de la planta, te da consejos sobre cómo cultivarla. 
+
+La segunda idea era un sitio web con IA que, al introducir un nombre completo, te devuelve toda la información relativa a ese nombre en internet para poder saber qué cosas hay en línea sobre ti. 
+
+Y finalmente, la idea que acordamos llevar a cabo.
 
 </details>
 
 <details>
 <summary><strong>3. Arquitectura del software</strong></summary>
 
-- <strong>Progreso:</strong> Definir módulos, componentes, dependencias y organización del sistema.
-- <strong>Descripción del avance:</strong> Esta parte aún no ha sido desarrollada.
+Para utilizar mejor los módulos definidos previamente.
 
 </details>
 
 <details>
 <summary><strong>4. Tecnologías a utilizar</strong></summary>
 
-- <strong>Progreso:</strong> Identificar herramientas, lenguajes y soluciones técnicas adecuadas para el proyecto.
-- <strong>Descripción del avance:</strong> Se ha empezado a valorar qué tecnologías serán necesarias para su desarrollo.
-[Read the Documentation](./backend.pdf)
+Esperamos implementar tecnología de comunicación inalámbrica y virtualización para poder utilizar nuestras máquinas virtuales para enrutar el servicio hacia el lado del cliente.
 
+- **Docker:** Se utilizará para el servicio de llamadas de voz proporcionado.
+- **LiveKit:** Se utilizará como estándar para SFU, que es el servicio empleado para alojar las llamadas de voz, usando el servicio RCT
+
+#### Plan con LiveKit + PHP.
+**LiveKit + PHP**:
+1. Alojar LiveKit en un VPS  que podría ser un binario + Redis + coturn.
+2. Debemos tener la tabla `voice_channels` en MySQL.
+3. El backend en PHP genera tokens y verifica quién puede entrar.
+4. El frontend usa `livekit-client` JS para mostrar quién habla, silenciar, etc.
 </details>
 
 <details>
-<summary><strong>5. Red y Arquitectura fisica</strong></summary>
-<strong>Primeros pasos</strong> Ahora, siendo el 10-11-2026 estamos utilizando Axoview para poder diseñar un mapa de red fisica
-- <strong>Progreso:</strong> Analizar la infraestructura de red y definir su estructura.
-- <strong>Descripción del avance:</strong> La sección está aún por completar. Pero a partir de el 10-11-2026 ya hemos comenzado haciendo progreso
+<summary><strong>5. Red y Arquitectura física</strong></summary>
+
+Arquitectura - Aquí está nuestro plan de [Arquitectura](./Arquitectura%20A4.pdf) 
+
+| Componente de sistema | Tecnología o framework | Versión | Puerto | Descripción de uso o requisitos | Enlace a documentación o información adicional |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Hardware** | Máquina virtual SERVER WEB - VirtualBox<br>• Disco duro virtual: 1,00 TB<br>• Tipo: VDI<br>• Memoria base (RAM): 6125 MB<br>• Número de CPUs: 2 CPUs<br>• Adaptadores Red | No | No | Máquina virtual creada en VirtualBox donde se ejecutará el proyecto. Recursos asignados: 6125 MB de RAM, 2 CPUs y disco virtual de 1 TB en formato VDI. | https://virtualbox.org |
+| **Sistema operativo** | Ubuntu Server<br>• Edición: Ubuntu Server 26.04.1 LTS (Resolute Raccoon)<br>• Tipo: Libre / Open Source (Canonical)<br>• Kernel Linux: 7.0<br>• Arquitectura: 64 bits (amd64)<br>• Soporte: LTS - hasta mayo de 2031<br>• RED: Red de DMZ | 26.04.1 LTS (Resolute Raccoon) | No | Sistema operativo libre instalado en la máquina virtual. En la Red de DMZ aloja el Servidor Web (Apache) y la Base de datos (MySQL) del proyecto. Es la zona expuesta a los usuarios (PC y Móvil). | https://ubuntu.com |
+| **Sistema operativo** | Ubuntu Server<br>• Edición: Ubuntu Server 26.04.1 LTS (Resolute Raccoon)<br>• Tipo: Libre / Open Source (Canonical)<br>• Kernel Linux: 7.0<br>• Arquitectura: 64 bits (amd64)<br>• Soporte: LTS - hasta mayo de 2031<br>• RED: Red de Gestión | 26.04.1 LTS (Resolute Raccoon) | No | Sistema operativo libre (Ubuntu Server) que se utilizará para ADDS + DNS. En la Red de Gestión aloja el servicio de directorio ADDS y el servicio DNS + DNS Internet. Se encarga de la gestión de usuarios / dominio y de la resolución de nombres. | https://ubuntu.com<br>https://ubuntu.com |
+| **Sistema operativo / Almacenamiento** | TrueNAS<br>• Sistema de almacenamiento en red (NAS)<br>• RED: Red de Backups | TrueNAS (última versión estable) | No | En la Red de Backups aloja el servidor BackUp. Se utiliza para las copias de seguridad del proyecto (base de datos, código y archivos). Está separado de la DMZ y de la Red de Gestión por el Firewall. | https://truenas.com |
+| **Seguridad / Firewall** | UFW + Firewall<br>• Firewall: UFW (Uncomplicated Firewall) sobre Ubuntu | UFW | No | Firewall central que conecta y separa las redes: Red de DMZ, Red de Backups y Red de Gestión. Filtra el tráfico entre PC / Móvil, los servidores y los backups, y solo deja pasar lo necesario (ej. HTTP/HTTPS a la DMZ). | https://ubuntu.com |
+| **Interfaz de usuario (Frontend)** | HTML + CSS<br>• Lenguaje de marcado: HTML5<br>• Hojas de estilo: CSS3<br>• Sin frameworks | HTML5<br>CSS3 | No | Interfaz de la red social: registro, perfil, hobbies, comunidades, grupos, conexiones, conversaciones y mensajes, notificaciones e invitaciones, y llamadas. HTML estructura y CSS da el diseño responsive. Se sirve desde Apache en la DMZ. | https://mozilla.org<br>https://mozilla.org |
+| **Lógica de negocio (Backend)** | PHP<br>• Lenguaje: PHP (PHP puro, sin framework)<br>• Se ejecuta con Apache | PHP 8.4 | 80 (a través de Apache) | Lógica de negocio: registro, perfiles, hobbies, comunidades, grupos, conexiones, bloqueo, mejores amigos, conversaciones y mensajes, roles, notificaciones e invitaciones, y llamadas. PHP recibe peticiones del Frontend, aplica la lógica, consulta/guarda en MySQL y devuelve HTML. | https://php.net |
+| **Servidor web** | Apache<br>• Apache HTTP Server<br>• RED: Red de DMZ (Ubuntu Server) | Apache 2.4 | 80 (HTTP)<br>443 (HTTPS) | Servidor web en la Red de DMZ (Ubuntu Server) que sirve las páginas HTML/CSS y ejecuta el código PHP. Recibe las peticiones del navegador, las pasa a PHP y devuelve la respuesta. | https://apache.org |
+| **Base de datos** | MySQL<br>• Base de datos relacional<br>• RED: Red de DMZ (Ubuntu Server) | MySQL 8.0 | 3306 | Base de datos en la Red de DMZ (Ubuntu Server) donde se guardan todas las tablas: Usuario, Perfil, Hobby, Comunidad, Grupo, Conexión, Conversación, Mensaje, Rol, Notificación e Invitación. PHP se conecta a MySQL para leer y guardar datos. | https://mysql.com |
+| **Sistema gestor de base de datos** | phpMyAdmin<br>• Gestor web de MySQL | phpMyAdmin 5.3 | 80 (a través de Apache) | Herramienta para gestionar MySQL desde el navegador: crear tablas, consultar datos y hacer copias de seguridad. Se usa solo en desarrollo. | https://phpmyadmin.net |
+| **Servicios de APIs** | REST<br>• API REST con PHP<br>• Formato: JSON | No | No | El Frontend se comunica con el Backend (PHP) mediante peticiones HTTP REST. PHP devuelve datos en JSON (ej. mensajes de una conversación). No tiene puerto propio: usa el 80 de Apache / PHP. | https://php.net |
+
+y sus [funcionalidades](./funcionalidades.pdf).
+
+| ID | Prioridad | Objetivo | Funcionalidad | Fecha Entrega | Estado |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **ID0** | Alta | Registrar usuarios | Crear una cuenta e iniciar sesión para guardar la información de cada usuario. | 11/12/26 | Pendiente |
+| **ID1** | Alta | Gestionar perfiles | Permitir modificar el perfil, incluyendo nombre público, descripción y foto. | 25/12/26 | Pendiente |
+| **ID2** | Media | Gestionar hobbies | Permitir seleccionar y añadir hobbies al perfil del usuario. | 08/01/27 | Pendiente |
+| **ID3** | Alta | Crear comunidades | Permitir crear comunidades sobre diferentes temas o intereses. | 22/01/27 | Pendiente |
+| **ID4** | Alta | Gestionar miembros de comunidades | Permitir unirse, salir y consultar los miembros de una comunidad. | 05/02/27 | Pendiente |
+| **ID5** | Media | Crear grupos | Permitir crear grupos para reunir a usuarios con intereses comunes. | 19/02/27 | Pendiente |
+| **ID6** | Media | Gestionar miembros de grupos | Permitir unirse, salir y consultar los miembros de un grupo. | 05/03/27 | Pendiente |
+| **ID7** | Alta | Conectar usuarios | Permitir enviar y aceptar solicitudes de amistad para conectar con otros usuarios. | 19/03/27 | Pendiente |
+| **ID8** | Media | Bloquear usuarios | Permitir bloquear a otros usuarios para evitar que contacten contigo. | 02/04/27 | Pendiente |
+| **ID9** | Baja | Gestionar mejores amigos | Permitir añadir usuarios a una lista de mejores amigos. | 16/04/27 | Pendiente |
+| **ID10** | Alta | Crear conversaciones | Permitir crear conversaciones privadas entre dos usuarios o conversaciones grupales. | 30/04/27 | Pendiente |
+| **ID11** | Alta | Enviar y recibir mensajes | Permitir enviar y recibir mensajes de texto en conversaciones privadas y grupales. | 14/05/27 | Pendiente |
+| **ID12** | Media | Gestionar roles | Permitir asignar roles como administrador o moderador dentro de comunidades y grupos. | 28/05/27 | Pendiente |
+| **ID13** | Media | Recibir notificaciones | Avisar a los usuarios sobre mensajes, solicitudes, invitaciones y otras actividades. | 11/06/27 | Pendiente |
+| **ID14** | Media | Invitar a comunidades | Permitir invitar a otros usuarios a unirse a una comunidad. | 25/06/27 | Pendiente |
+| **ID15** | Media | Invitar a grupos | Permitir invitar a otros usuarios a unirse a un grupo. | 09/07/27 | Pendiente |
+| **ID16** | Alta | Realizar llamadas privadas | Permitir realizar llamadas de voz o vídeo entre dos amigos. | 23/07/27 | Pendiente |
+| **ID17** | Alta | Realizar llamadas grupales | Permitir realizar llamadas de voz o vídeo con varios usuarios dentro de un grupo. | 06/08/27 | Pendiente |
 
    <details>
-    <summary><strong>a) Diagrama de la red</strong></summary>
+    <summary><strong>a) Diagrama de arquitectura de red</strong></summary>
 
-  Se representará la estructura de la red, incluyendo los dispositivos conectados, las conexiones entre ellos y la distribución de servicios.
-    </details>
-    <details>
-    <summary><strong>b) Mapa físico</strong></summary>
-    Se describirá la disposición física de los equipos y dispositivos que forman la infraestructura del proyecto.
-    </details>
-    <details>
-    <summary><strong>c) Mapa lógico</strong></summary>
-    Se explicará la organización lógica de la red, incluyendo la relación entre servicios, equipos y protocolos utilizados.
-    </details>
+   ![axoview diagrama](axoview.png)
 
-</details>
-
-<details>
-<summary><strong>6. Web</strong></summary>
-
-- <strong>Progreso:</strong> Definir la estructura, contenido y funcionalidad de la interfaz web.
-- <strong>Descripción del avance:</strong> La parte web aún no se ha desarrollado.
-
-    <details>
-    <summary><strong>a) Diseño</strong></summary>
-
-  - <strong>  07/10/2026 </strong> Discusión y conversacion acerca de diseño de mockup
-  - <strong>  13/10/2026 </strong> Progreso acerca de el wireframe inicial
-  - <strong>  15/10/2026 </strong> En este día avanzamos considerablemente la forma que visualizamos nuestra aplicación Web, hablando del tema Wirefram
-
-    </details>
-
-    <details>
-    <summary><strong>b) Mockup</strong></summary>
-
-    Empezamos el 21/10/2026, para hacer ya el Mockup, tras arreglar los errores que teníamos en el wireframe, aunque no llevamos mucho, ya hemos elegido entre todos las paletas de colores para las paginas web
-    22/10/2026; Estamos dando color, diseño + tipo de letra, a la pagina web, le dimos estos valores de colores;
-    <img width="984" height="628" alt="image" src="https://github.com/user-attachments/assets/08e68bda-7e74-4602-811c-8d6cf6ceccf6" />
-    Y el tipo de letra es Roobert.
-[Read the Documentation](./HobbyHub.pdf)
-[Read the Documentation](./wireframe.pdf)
-    </details>
-
-  <details>
-    <summary><strong>c) Mapa de navegabilidad</strong></summary>
-
-Se describirá la estructura de navegación de la web y la relación entre sus distintas páginas o secciones.
-
-</details>
-
-<details>
-<summary><strong>d) Base de datos</strong></summary>
-<strong> 10-11-2026 </strong> Hoy hemos decidio actualizar esta pagina de github y hemos estado formando tablas para el mapa de relaciones dado a desafíos organizando el diagrama. Aun estamos puliendo las tablas
-Se analizará la organización de la información que almacenará la aplicación, así como las entidades y relaciones necesarias.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>7. Servicios explicado de un modo sencillo (vinculado al diagrama de la red)</strong></summary>
-
-- <strong>Progreso:</strong> Explicar cada servicio del sistema con un enfoque claro y accesible.
-- <strong>Descripción del avance:</strong> Esta sección se desarrollará en una fase posterior del proyecto.
-
-<details>
-<summary><strong>a) DNS</strong></summary>
-
-Se explicará el funcionamiento del sistema de nombres de dominio y su utilidad para resolver direcciones dentro de la red.
-
-</details>
-
-<details>
-<summary><strong>b) DHCP</strong></summary>
-
-Se describirá la asignación automática de direcciones IP a los equipos conectados a la red.
-
-</details>
-
-<details>
-<summary><strong>c) Apache</strong></summary>
-
-Se explicará el papel del servidor web dentro de la infraestructura y su relación con la aplicación desarrollada.
-
-</details>
-
-<details>
-<summary><strong>d) Firewall</strong></summary>
-
-Se analizará la función de protección de la red frente a accesos no autorizados y amenazas externas.
-
-</details>
-
-<details>
-<summary><strong>e) Copias de seguridad</strong></summary>
-
-Se describirá la importancia de realizar copias de seguridad para garantizar la seguridad y disponibilidad de la información.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>8. Conclusiones</strong></summary>
-
-- <strong>Progreso:</strong> Recoger los resultados obtenidos y las reflexiones finales del proyecto.
-- <strong>Descripción del avance:</strong> Se realizará al finalizar el trabajo.
-
-</details>
-
-<details>
-<summary><strong>9. Bibliografía</strong></summary>
-
-- <strong>Progreso:</strong> Incluir referencias y fuentes consultadas para la elaboración del proyecto.
-- <strong>Descripción del avance:</strong> Está pendiente de completarse.
-
-</details>
-
-<details>
-<summary><strong>10. Guías de usuario</strong></summary>
-
-- <strong>Progreso:</strong> Documentar el uso del proyecto, su acceso y funcionamiento.
-- <strong>Descripción del avance:</strong> Este apartado se desarrollará cuando el sistema esté más avanzado.
+   </details>
 
 </details>
 
 ---
 
-### 📝 webgrafía
-
-Aqui es donde ponemos los links consultados para trabajar en nuestro proyecto.
-
 <div align="center">
-  <sub>HobbyHub · SMX 2</sub>
+  <sub>HobbyHub</sub>
 </div>
